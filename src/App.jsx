@@ -1,10 +1,7 @@
-import { useRef } from "react";
 import { useState } from "react";
 
 function App() {
   const [likes, setLikes] = useState(0);
-
-  const sampleRef = useRef(null);
 
   return (
     <div>
